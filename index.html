@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Museo ng Pamana | Heritage & Cultural Museum</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80">
+
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark bg-heritage sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold font-serif" href="#home">🏛️ Museo ng Pamana</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#exhibits">Exhibits</a></li>
+          <li class="nav-item"><a class="nav-link" href="#timeline">Timeline</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Virtual Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#events">Events & Tours</a></li>
+          <li class="nav-item"><a class="nav-link" href="#visit">Plan Your Visit</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-gold text-dark fw-semibold ms-lg-2 px-3" href="#calculator">Ticket Calculator</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="home" class="hero-section text-white d-flex align-items-center">
+    <div class="container text-center">
+      <span class="badge bg-gold text-dark mb-3 px-3 py-2 text-uppercase">Preserving Local Cultural Heritage</span>
+      <h1 class="display-3 fw-bold font-serif mb-3">Stories Carved in Time</h1>
+      <p class="lead mb-4 mx-auto" style="max-width: 650px;">Explore centuries of artistry, ancestral traditions, and historical milestones through our curated collections and interactive archives.</p>
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <a href="#exhibits" class="btn btn-gold btn-lg fw-semibold">Explore Exhibits</a>
+        <a href="#visit" class="btn btn-outline-light btn-lg">Plan Your Visit</a>
+      </div>
+    </div>
+  </header>
+
+    <!-- 1. Exhibits & Collections -->
+  <section id="exhibits" class="py-5">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <h2 class="font-serif fw-bold">Featured Exhibits & Collections</h2>
+        <p class="text-muted">Discover permanent galleries and rotating cultural showcases.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm exhibit-card">
+            <img src="images/pottery.jpg" class="card-img-top" alt="Pre-Colonial Pottery">
+            <div class="card-body">
+              <span class="badge bg-secondary mb-2">Gallery I • Permanent</span>
+              <h5 class="card-title font-serif fw-bold">Ancestral Earth & Clay</h5>
+              <p class="card-text text-muted">Intricate burial jars, ritual vessels, and daily stoneware crafted by early riverside settlements over 800 years ago.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm exhibit-card">
+            <img src="images/weaving.jpg" class="card-img-top" alt="Traditional Weaving">
+            <div class="card-body">
+              <span class="badge bg-secondary mb-2">Gallery II • Permanent</span>
+              <h5 class="card-title font-serif fw-bold">Threads of Identity</h5>
+              <p class="card-text text-muted">Hand-loomed textiles, natural indigo dyes, and ceremonial garments showcasing indigenous geometric storytelling.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm exhibit-card">
+            <img src="images/archives.jpg" class="card-img-top" alt="Archival Chronicles">
+            <div class="card-body">
+              <span class="badge bg-warning text-dark mb-2">Gallery III • Special Exhibit</span>
+              <h5 class="card-title font-serif fw-bold">Archival Maps & Chronicles</h5>
+              <p class="card-text text-muted">Original 19th-century cartography, printing presses, and handwritten letters tracing the town's civic evolution.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+   <!-- 2. Interactive History Timeline -->
+  <section id="timeline" class="py-5 bg-light-sand">
+    <div class="container py-4">
+      <div class="text-center mb-4">
+        <h2 class="font-serif fw-bold">Interactive History Timeline</h2>
+        <p class="text-muted">Select an era below to explore key milestones in our heritage.</p>
+      </div>
+
+      <!-- Era Selector Buttons -->
+      <div class="d-flex justify-content-center flex-wrap gap-2 mb-4" id="timelineButtons">
+        <button class="btn btn-heritage active" data-era="era1">Pre-1500s: Early Settlements</button>
+        <button class="btn btn-outline-dark" data-era="era2">1600s–1800s: Town Founding</button>
+        <button class="btn btn-outline-dark" data-era="era3">1898–1945: Age of Awakening</button>
+        <button class="btn btn-outline-dark" data-era="era4">1950s–Present: Cultural Revival</button>
+      </div>
+
+      <!-- Timeline Display Card -->
+      <div class="card border-0 shadow-sm mx-auto" style="max-width: 850px;">
+        <div class="row g-0 align-items-center">
+          <div class="col-md-5">
+            <img id="timelineImg" src="images/pottery.jpg" class="img-fluid rounded-start h-100 object-fit-cover" style="min-height: 260px;" alt="Historical Era">
+          </div>
+          <div class="col-md-7">
+            <div class="card-body p-4">
+              <span id="timelineYear" class="text-uppercase fw-bold text-warning-emphasis small">Pre-1500s</span>
+              <h3 id="timelineTitle" class="font-serif fw-bold mt-1">Riverbank Trade & Craftsmanship</h3>
+              <p id="timelineDesc" class="text-muted mb-0">Early communities flourished along the river delta, establishing maritime trade routes with neighboring islands and mastering goldsmithing, pottery, and boat building.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="gallery" class="py-5">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <h2 class="font-serif fw-bold">Virtual Exhibit Gallery</h2>
+        <p class="text-muted">Click any artifact to inspect high-resolution details and curator notes.</p>
+      </div>
+      <div class="row g-3">
+        <div class="col-6 col-md-3">
+          <div class="gallery-item rounded overflow-hidden shadow-sm" data-bs-toggle="modal" data-bs-target="#artifactModal"
+               data-title="14th-Century Celadon Bowl"
+               data-origin="Excavated in Sector B • Circa 1350"
+               data-desc="Glazed stoneware bowl preserved intact, demonstrating active maritime ceramic exchange."
+               data-img="images/celadon.jpg">
+            <img src="images/celadon.jpg" class="img-fluid" alt="Artifact 1">
+            <div class="gallery-overlay"><span>🔍 Inspect Artifact</span></div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="gallery-item rounded overflow-hidden shadow-sm" data-bs-toggle="modal" data-bs-target="#artifactModal"
+               data-title="Ceremonial Brass Gong"
+               data-origin="Highland Collection • Circa 1780"
+               data-desc="Cast bronze percussion instrument used during harvest festivals and community assemblies."
+               data-img="images/gong.jpg">
+            <img src="images/gong.jpg" class="img-fluid" alt="Artifact 2">
+            <div class="gallery-overlay"><span>🔍 Inspect Artifact</span></div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="gallery-item rounded overflow-hidden shadow-sm" data-bs-toggle="modal" data-bs-target="#artifactModal"
+               data-title="First Municipal Charter"
+               data-origin="City Archives • Dated 1842"
+               data-desc="Ink on cotton rag paper detailing early town boundaries, water rights, and public plazas."
+               data-img="images/charter.jpg">
+            <img src="images/charter.jpg" class="img-fluid" alt="Artifact 3">
+            <div class="gallery-overlay"><span>🔍 Inspect Artifact</span></div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="gallery-item rounded overflow-hidden shadow-sm" data-bs-toggle="modal" data-bs-target="#artifactModal"
+               data-title="Hand-Carved Wooden Relic"
+               data-origin="Sanctuary Wing • Circa 1890"
+               data-desc="Molave hardwood sculpture carved by local artisans using traditional chisels."
+               data-img="images/relic.jpg">
+            <img src="images/relic.jpg" class="img-fluid" alt="Artifact 4">
+            <div class="gallery-overlay"><span>🔍 Inspect Artifact</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Events & Guided Tour Schedule -->
+  <section id="events" class="py-5 bg-light-sand">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <h2 class="font-serif fw-bold">Events & Guided Tour Schedule</h2>
+        <p class="text-muted">Join our daily docent-led tours and weekend cultural workshops.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="card border-0 shadow-sm h-100">
+            <div class="card-body p-4">
+              <h4 class="font-serif fw-bold mb-3">Daily Guided Tours</h4>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+                  <div><strong>Morning Heritage Walk</strong><br><small class="text-muted">Galleries I & II • English / Filipino</small></div>
+                  <span class="badge bg-heritage">10:00 AM</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+                  <div><strong>Archives & Manuscripts Tour</strong><br><small class="text-muted">Gallery III • Curator-Led</small></div>
+                  <span class="badge bg-heritage">2:00 PM</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+                  <div><strong>Architecture & Courtyard Highlights</strong><br><small class="text-muted">Main Plaza • Open to All</small></div>
+                  <span class="badge bg-heritage">4:00 PM</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card border-0 shadow-sm h-100">
+            <div class="card-body p-4">
+              <h4 class="font-serif fw-bold mb-3">Upcoming Cultural Events</h4>
+              <div class="d-flex align-items-start mb-3 pb-3 border-bottom">
+                <div class="date-box bg-gold text-dark text-center rounded p-2 me-3 fw-bold">
+                  <span class="d-block small">DEC</span>
+                  <span class="fs-5">14</span>
+                </div>
+                <div>
+                  <h6 class="fw-bold mb-1">Traditional Loom Weaving Demonstration</h6>
+                  <p class="text-muted small mb-0">Live demonstration by master weavers from 1:00 PM to 4:00 PM at the Main Atrium.</p>
+                </div>
+              </div>
+              <div class="d-flex align-items-start">
+                <div class="date-box bg-gold text-dark text-center rounded p-2 me-3 fw-bold">
+                  <span class="d-block small">DEC</span>
+                  <span class="fs-5">21</span>
+                </div>
+                <div>
+                  <h6 class="fw-bold mb-1">Night at the Museum: Acoustic Heritage</h6>
+                  <p class="text-muted small mb-0">Extended evening hours until 9:00 PM featuring indigenous instruments and folk storytelling.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 & 6. Visitor Information + Group Ticket Calculator -->
+  <section id="visit" class="py-5">
+    <div class="container py-4">
+      <div class="row g-5">
+        <!-- Visitor Information -->
+        <div class="col-lg-6">
+          <h2 class="font-serif fw-bold mb-4">Plan Your Visit</h2>
+          <div class="mb-4">
+            <h5 class="fw-bold">🕒 Opening Hours</h5>
+            <p class="text-muted mb-1">Tuesday – Sunday: 9:00 AM – 6:00 PM</p>
+            <p class="text-muted small">Closed on Mondays and major national holidays.</p>
+          </div>
+          <div class="mb-4">
+            <h5 class="fw-bold">📍 Location</h5>
+            <p class="text-muted">124 Heritage Plaza Avenue, Quezon City, Metro Manila</p>
+          </div>
+          <div class="mb-4">
+            <h5 class="fw-bold">🎟️ Standard Admission Rates</h5>
+            <ul class="list-unstyled text-muted">
+              <li>• <strong>Adults:</strong> ₱150</li>
+              <li>• <strong>Students (with valid ID):</strong> ₱80</li>
+              <li>• <strong>Seniors & PWDs:</strong> ₱100</li>
+              <li>• <strong>Children (under 7 years old):</strong> Free</li>
+            </ul>
+          </div>
+          <div>
+            <h5 class="fw-bold">📋 Museum Rules & Etiquette</h5>
+            <ul class="text-muted small">
+              <li>Flash photography and tripods are strictly prohibited inside galleries.</li>
+              <li>Do not touch artifacts, display cases, or sculptures.</li>
+              <li>Food, bottled drinks, and large backpacks must be checked at the baggage counter.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Group Ticket Price Calculator -->
+        <div class="col-lg-6" id="calculator">
+          <div class="card border-0 shadow p-4 bg-light-sand">
+            <h3 class="font-serif fw-bold mb-2">Group Ticket Calculator</h3>
+            <p class="text-muted small mb-4">Estimate admission costs for families, school field trips, or tour groups. <strong>Groups of 15+ receive an automatic 15% discount!</strong></p>
+            
+            <div class="row g-3 mb-3">
+              <div class="col-6">
+                <label for="qtyAdult" class="form-label fw-semibold">Adults (₱150)</label>
+                <input type="number" id="qtyAdult" class="form-control ticket-input" min="0" value="2">
+              </div>
+              <div class="col-6">
+                <label for="qtyStudent" class="form-label fw-semibold">Students (₱80)</label>
+                <input type="number" id="qtyStudent" class="form-control ticket-input" min="0" value="0">
+              </div>
+              <div class="col-6">
+                <label for="qtySenior" class="form-label fw-semibold">Seniors / PWDs (₱100)</label>
+                <input type="number" id="qtySenior" class="form-control ticket-input" min="0" value="0">
+              </div>
+              <div class="col-6">
+                <label for="qtyChild" class="form-label fw-semibold">Children under 7 (Free)</label>
+                <input type="number" id="qtyChild" class="form-control ticket-input" min="0" value="0">
+              </div>
+            </div>
+
+            <div class="form-check mb-4">
+              <input class="form-check-input ticket-input" type="checkbox" id="addGuidedTour">
+              <label class="form-check-label" for="addGuidedTour">
+                Add Private Docent Guided Tour (+₱500 flat group fee)
+              </label>
+            </div>
+
+            <div class="border-top pt-3">
+              <div class="d-flex justify-content-between mb-1">
+                <span>Total Visitors:</span>
+                <strong id="totalVisitors">2</strong>
+              </div>
+              <div class="d-flex justify-content-between mb-1 text-success" id="discountRow" style="display: none !important;">
+                <span>Group Discount (15% off tickets):</span>
+                <strong id="discountAmount">-₱0.00</strong>
+              </div>
+              <div class="d-flex justify-content-between fs-4 fw-bold text-heritage mt-2">
+                <span>Estimated Total:</span>
+                <span id="totalPrice">₱300.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-heritage text-white py-4 text-center">
+    <div class="container">
+      <p class="font-serif fs-5 mb-1">Museo ng Pamana</p>
+      <p class="small text-white-50 mb-0">Preserving history, inspiring future generations. &copy; 2026 All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Artifact Inspection Modal -->
+  <div class="modal fade" id="artifactModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header border-0">
+          <h5 class="modal-title font-serif fw-bold" id="modalTitle">Artifact Title</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-0">
+          <img id="modalImg" src="" class="img-fluid rounded mb-3 w-100" style="max-height: 300px; object-fit: cover;" alt="Artifact Preview">
+          <span id="modalOrigin" class="badge bg-gold text-dark mb-2"></span>
+          <p id="modalDesc" class="text-muted mb-0"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+  <!-- All Interactive Features + Local Image Loader -->
+  <script>
+    // 1. Auto-load local images from your "images/" folder
+    const hero = document.querySelector(".hero-section");
+    if (hero) {
+      hero.style.backgroundImage = "linear-gradient(rgba(30, 18, 10, 0.72), rgba(30, 18, 10, 0.72)), url('images/hero.jpg')";
+    }
+
+    const exhibitFiles = ["images/pottery.jpg", "images/weaving.jpg", "images/archives.jpg"];
+    document.querySelectorAll("#exhibits .card-img-top").forEach((img, i) => {
+      if (exhibitFiles[i]) img.src = exhibitFiles[i];
+    });
+
+    const timelineImg = document.getElementById("timelineImg");
+    if (timelineImg) timelineImg.src = "images/pottery.jpg";
+
+    const galleryFiles = ["images/celadon.jpg", "images/gong.jpg", "images/charter.jpg", "images/relic.jpg"];
+    document.querySelectorAll(".gallery-item").forEach((item, i) => {
+      if (galleryFiles[i]) {
+        item.dataset.img = galleryFiles[i];
+        const img = item.querySelector("img");
+        if (img) img.src = galleryFiles[i];
+      }
+    });
+
+  <script>
+    const timelineData = {
+      era1: {
+        year: "Pre-1500s",
+        title: "Riverbank Trade & Craftsmanship",
+        desc: "Early communities flourished along the river delta, establishing maritime trade routes with neighboring islands and mastering goldsmithing, pottery, and boat building.",
+        img: "images/pottery.jpg"
+      },
+      era2: {
+        year: "1600s – 1800s",
+        title: "Founding of the Historic Plaza",
+        desc: "Stone bridges, civic halls, and heritage houses were erected around the central town square, blending indigenous building techniques with colonial stone masonry.",
+        img: "images/hero.jpg"
+      },
+      era3: {
+        year: "1898 – 1945",
+        title: "Age of Awakening & Resilience",
+        desc: "Local writers, educators, and revolutionaries published independent newspapers and safeguarded cultural manuscripts through periods of upheaval and rebuilding.",
+        img: "images/archives.jpg"
+      },
+      era4: {
+        year: "1950s – Present",
+        title: "Cultural Revival & Heritage Conservation",
+        desc: "Established in 1978, Museo ng Pamana began cataloguing donated family heirlooms and archaeological finds to educate new generations.",
+        img: "images/weaving.jpg"
+      }
+    };
+
+    document.querySelectorAll('#timelineButtons button').forEach(btn => {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('#timelineButtons button').forEach(b => {
+          b.classList.remove('btn-heritage', 'active');
+          b.classList.add('btn-outline-dark');
+        });
+        this.classList.remove('btn-outline-dark');
+        this.classList.add('btn-heritage', 'active');
+
+        const data = timelineData[this.dataset.era];
+        document.getElementById('timelineYear').textContent = data.year;
+        document.getElementById('timelineTitle').textContent = data.title;
+        document.getElementById('timelineDesc').textContent = data.desc;
+        document.getElementById('timelineImg').src = data.img;
+      });
+    });
+
+    const artifactModal = document.getElementById('artifactModal');
+    if (artifactModal) {
+      artifactModal.addEventListener('show.bs.modal', event => {
+        const card = event.relatedTarget;
+        document.getElementById('modalTitle').textContent = card.dataset.title;
+        document.getElementById('modalOrigin').textContent = card.dataset.origin;
+        document.getElementById('modalDesc').textContent = card.dataset.desc;
+        document.getElementById('modalImg').src = card.dataset.img;
+      });
+    }
+
+    function calculateTickets() {
+      const adults = Math.max(0, parseInt(document.getElementById('qtyAdult').value) || 0);
+      const students = Math.max(0, parseInt(document.getElementById('qtyStudent').value) || 0);
+      const seniors = Math.max(0, parseInt(document.getElementById('qtySenior').value) || 0);
+      const children = Math.max(0, parseInt(document.getElementById('qtyChild').value) || 0);
+      const hasTour = document.getElementById('addGuidedTour').checked;
+
+      const totalVisitors = adults + students + seniors + children;
+      let ticketSubtotal = (adults * 150) + (students * 80) + (seniors * 100);
+      let discount = 0;
+
+      const discountRow = document.getElementById('discountRow');
+      if (totalVisitors >= 15 && ticketSubtotal > 0) {
+        discount = ticketSubtotal * 0.15;
+        discountRow.style.setProperty('display', 'flex', 'important');
+      } else {
+        discountRow.style.setProperty('display', 'none', 'important');
+      }
+
+      const tourFee = hasTour ? 500 : 0;
+      const finalTotal = (ticketSubtotal - discount) + tourFee;
+
+      document.getElementById('totalVisitors').textContent = totalVisitors;
+      document.getElementById('discountAmount').textContent = `-₱${discount.toFixed(2)}`;
+      document.getElementById('totalPrice').textContent = `₱${finalTotal.toFixed(2)}`;
+    }
+
+    document.querySelectorAll('.ticket-input').forEach(input => {
+      input.addEventListener('input', calculateTickets);
+      input.addEventListener('change', calculateTickets);
+    });
+  </script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const base = "https://" + "picsum.photos/id/";
+
+      <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const hero = document.querySelector(".hero-section");
+      if (hero) {
+        hero.style.backgroundImage = "linear-gradient(rgba(30, 18, 10, 0.72), rgba(30, 18, 10, 0.72)), url('images/hero.jpg')";
+      }
+
+      const exhibitFiles = ["images/pottery.jpg", "images/weaving.jpg", "images/archives.jpg"];
+      document.querySelectorAll("#exhibits .card-img-top").forEach((img, i) => {
+        if (exhibitFiles[i]) img.src = exhibitFiles[i];
+      });
+
+      const timelineImg = document.getElementById("timelineImg");
+      if (timelineImg) timelineImg.src = "images/pottery.jpg";
+
+      if (typeof timelineData !== "undefined") {
+        timelineData.era1.img = "images/pottery.jpg";
+        timelineData.era2.img = "images/hero.jpg";
+        timelineData.era3.img = "images/archives.jpg";
+        timelineData.era4.img = "images/weaving.jpg";
+      }
+
+      const galleryFiles = ["images/celadon.jpg", "images/gong.jpg", "images/charter.jpg", "images/relic.jpg"];
+      document.querySelectorAll(".gallery-item").forEach((item, i) => {
+        if (galleryFiles[i]) {
+          item.dataset.img = galleryFiles[i];
+          const img = item.querySelector("img");
+          if (img) img.src = galleryFiles[i];
+        }
+      });
+    });
+  </script>
+
+
+</body>
+</html>
+
